@@ -11,8 +11,6 @@ It is developed in macOS environment with Limine bootloader and it is for x86_64
 brew install x86_64-elf-gcc x86_64-elf-binutils xorriso limine cmake
 ```
 
-> **Important Note:** `limine` homebrew packet should be v12+  check it with`limine --version` command.
-
 ---
 
 ## Build and Run Operation
@@ -48,7 +46,7 @@ DevOS/
 
 ---
 
-## ISO Yapısı
+## ISO Structure
 
 ```
 iso_root/
@@ -62,5 +60,3 @@ iso_root/
 ```
 
 ---
-
-Kernel boot olduğunda framebuffer'ı kırmızıya boyar (`0x00FF0000`) ve `hlt` döngüsüne girer.
